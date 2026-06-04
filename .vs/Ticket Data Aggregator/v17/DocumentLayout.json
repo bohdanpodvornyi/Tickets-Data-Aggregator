@@ -1,0 +1,109 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\source\\repos\\Ticket Data Aggregator\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A975F228-EB51-4EC9-8357-1162EF79CB9F}|Ticket Data Aggregator\\Ticket Data Aggregator.csproj|c:\\users\\user\\source\\repos\\ticket data aggregator\\ticket data aggregator\\ticketaggregator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A975F228-EB51-4EC9-8357-1162EF79CB9F}|Ticket Data Aggregator\\Ticket Data Aggregator.csproj|solutionrelative:ticket data aggregator\\ticketaggregator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A975F228-EB51-4EC9-8357-1162EF79CB9F}|Ticket Data Aggregator\\Ticket Data Aggregator.csproj|c:\\users\\user\\source\\repos\\ticket data aggregator\\ticket data aggregator\\filesysteminteraction\\pdfreader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A975F228-EB51-4EC9-8357-1162EF79CB9F}|Ticket Data Aggregator\\Ticket Data Aggregator.csproj|solutionrelative:ticket data aggregator\\filesysteminteraction\\pdfreader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A975F228-EB51-4EC9-8357-1162EF79CB9F}|Ticket Data Aggregator\\Ticket Data Aggregator.csproj|c:\\users\\user\\source\\repos\\ticket data aggregator\\ticket data aggregator\\filesysteminteraction\\filemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A975F228-EB51-4EC9-8357-1162EF79CB9F}|Ticket Data Aggregator\\Ticket Data Aggregator.csproj|solutionrelative:ticket data aggregator\\filesysteminteraction\\filemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A975F228-EB51-4EC9-8357-1162EF79CB9F}|Ticket Data Aggregator\\Ticket Data Aggregator.csproj|c:\\users\\user\\source\\repos\\ticket data aggregator\\ticket data aggregator\\datatypes\\ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A975F228-EB51-4EC9-8357-1162EF79CB9F}|Ticket Data Aggregator\\Ticket Data Aggregator.csproj|solutionrelative:ticket data aggregator\\datatypes\\ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A975F228-EB51-4EC9-8357-1162EF79CB9F}|Ticket Data Aggregator\\Ticket Data Aggregator.csproj|c:\\users\\user\\source\\repos\\ticket data aggregator\\ticket data aggregator\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A975F228-EB51-4EC9-8357-1162EF79CB9F}|Ticket Data Aggregator\\Ticket Data Aggregator.csproj|solutionrelative:ticket data aggregator\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TicketAggregator.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Ticket Data Aggregator\\Ticket Data Aggregator\\TicketAggregator.cs",
+              "RelativeDocumentMoniker": "Ticket Data Aggregator\\TicketAggregator.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Ticket Data Aggregator\\Ticket Data Aggregator\\TicketAggregator.cs",
+              "RelativeToolTip": "Ticket Data Aggregator\\TicketAggregator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T15:22:03.542Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PdfReader.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Ticket Data Aggregator\\Ticket Data Aggregator\\FileSystemInteraction\\PdfReader.cs",
+              "RelativeDocumentMoniker": "Ticket Data Aggregator\\FileSystemInteraction\\PdfReader.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Ticket Data Aggregator\\Ticket Data Aggregator\\FileSystemInteraction\\PdfReader.cs",
+              "RelativeToolTip": "Ticket Data Aggregator\\FileSystemInteraction\\PdfReader.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T15:24:25.328Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Ticket.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Ticket Data Aggregator\\Ticket Data Aggregator\\DataTypes\\Ticket.cs",
+              "RelativeDocumentMoniker": "Ticket Data Aggregator\\DataTypes\\Ticket.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Ticket Data Aggregator\\Ticket Data Aggregator\\DataTypes\\Ticket.cs",
+              "RelativeToolTip": "Ticket Data Aggregator\\DataTypes\\Ticket.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T15:22:45.432Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FileManager.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Ticket Data Aggregator\\Ticket Data Aggregator\\FileSystemInteraction\\FileManager.cs",
+              "RelativeDocumentMoniker": "Ticket Data Aggregator\\FileSystemInteraction\\FileManager.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Ticket Data Aggregator\\Ticket Data Aggregator\\FileSystemInteraction\\FileManager.cs",
+              "RelativeToolTip": "Ticket Data Aggregator\\FileSystemInteraction\\FileManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T15:19:32.079Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Ticket Data Aggregator\\Ticket Data Aggregator\\Program.cs",
+              "RelativeDocumentMoniker": "Ticket Data Aggregator\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Ticket Data Aggregator\\Ticket Data Aggregator\\Program.cs",
+              "RelativeToolTip": "Ticket Data Aggregator\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T08:20:06.94Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

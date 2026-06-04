@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "iW1++RR8WYk=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\user\\source\\repos\\Ticket Data Aggregator\\Ticket Data Aggregator\\Ticket Data Aggregator.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\user\\.nuget\\packages\\pdfpig\\0.1.14\\pdfpig.0.1.14.nupkg.sha512"
+  ],
+  "logs": []
+}
